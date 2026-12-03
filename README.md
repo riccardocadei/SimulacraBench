@@ -5,6 +5,7 @@ The task: for respondents held out of a survey (UNHCR, UNICEF, World Bank), pred
 answer from a few facts that are always known about them and the full answers of several thousand other respondents.
 
 **Test-phase result** (leaderboard, two decimals shown): skill 0.49 overall; UNICEF 0.34, World Bank 0.24, UNHCR 0.88.
+Winner of the **UNICEF Track Prize**; the slides and poster of the winner presentation are in [`talk/`](talk/).
 
 The method and its evidence are described in the technical report submitted to the competition.
 
@@ -32,6 +33,7 @@ compensation of the grader's probability floor. A time planner keeps the run ins
 | `scripts/build_bench.py`, `resplit.py`, `make_afrowb76.py`, `make_arab_*.py` | Convert public surveys into the competition format (method selection only) |
 | `experiments/` | Scripts that reproduce the report's evidence with the scored code (see its README) |
 | `environment.lock.txt` | The Python 3.13 environment used for development and timing |
+| `talk/` | Slides (Manim) and poster (LuaLaTeX) of the UNICEF Track winner presentation (see its README) |
 
 ## Reproduce the submission zip
 

@@ -13,3 +13,11 @@ bench/
 # pretrained weights: fetched by scripts/fetch_weights.sh
 submission/weights/*.safetensors
 submission/weights/*.ckpt
+# talk: render outputs
+talk/slides/media/
+talk/slides/slides/
+talk/slides/presentation*.html
+talk/slides/presentation_assets/
+talk/poster/figs/
+talk/poster/*.aux
+talk/poster/*.log
