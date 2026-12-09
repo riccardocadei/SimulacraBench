@@ -35,7 +35,7 @@ done
 manim-slides convert --to html -c one_file=true "${CLASSES[@]}" presentation.html   # open in a browser
 ```
 
-`figures/` holds stills of four slides, used in the main README.
+`figures/` holds stills of three slides, used in the main README.
 
 ## Poster (`poster/`)
 
