@@ -1,6 +1,6 @@
 # Winner talk and poster (SimulacraBench 2026, UNICEF track)
 
-Sources of the 5-minute winner video's slides ([watch them online](https://riccardocadei.github.io/SimulacraBench/)) and of the
+Sources of the 5-minute winner video's slides ([watch them online](https://www.riccardocadei.com/SimulacraBench/)) and of the
 61 × 85 cm poster ([PDF](poster/poster.pdf)). Every number shown comes from
 `slides/data.py`, with its source; the poster reads the same file.
 

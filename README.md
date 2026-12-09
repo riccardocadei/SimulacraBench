@@ -1,11 +1,11 @@
 # Structural Priors Are All You Need
 
-[![Structural Priors Are All You Need](talk/figures/title.png)](https://riccardocadei.github.io/SimulacraBench/)
+[![Structural Priors Are All You Need](talk/figures/title.png)](https://www.riccardocadei.com/SimulacraBench/)
 
 Our entry to [SimulacraBench](https://simulacrabench.org/) (NeurIPS 2026 competition track), winner of the
 **UNICEF Track Prize**.
 
-**[Slides](https://riccardocadei.github.io/SimulacraBench/)** · **[Poster (PDF)](talk/poster/poster.pdf)** ·
+**[Slides](https://www.riccardocadei.com/SimulacraBench/)** · **[Poster (PDF)](talk/poster/poster.pdf)** ·
 [Talk sources](talk/)
 
 ## Task
