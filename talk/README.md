@@ -1,6 +1,7 @@
 # Winner talk and poster (SimulacraBench 2026, UNICEF track)
 
-Sources of the 5-minute winner video's slides and of the 61 × 85 cm poster. Every number shown comes from
+Sources of the 5-minute winner video's slides ([watch them online](https://riccardocadei.github.io/SimulacraBench/)) and of the
+61 × 85 cm poster ([PDF](poster/poster.pdf)). Every number shown comes from
 `slides/data.py`, with its source; the poster reads the same file.
 
 ## Slides (`slides/`)
@@ -33,6 +34,8 @@ for f in scenes/s[0-9][0-9]_*.py; do
 done
 manim-slides convert --to html -c one_file=true "${CLASSES[@]}" presentation.html   # open in a browser
 ```
+
+`figures/` holds stills of four slides, used in the main README.
 
 ## Poster (`poster/`)
 
